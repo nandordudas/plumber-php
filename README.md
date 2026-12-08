@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** Plumber PHP now lives in the monorepo
+> [plumberphp/plumber](https://github.com/plumberphp/plumber) and is published as
+> [`plumberphp/core`](https://packagist.org/packages/plumberphp/core) (namespace `Plumber\`).
+> Docs: [plumberphp.dev](https://plumberphp.dev). Upgrading: [plumberphp.dev/guide/packages](https://plumberphp.dev/guide/packages#upgrading-to-plumberphp).
+
 <p align="center">
   <img src="docs/public/logo.png" alt="plumber-php mascot, a plumber holding a wrench and a pipe" width="180">
 </p>

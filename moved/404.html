@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Plumber PHP has moved to plumberphp.dev</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://plumberphp.dev/">
+<script>
+  // /plumber-php/<page> → https://plumberphp.dev/<page>; pages that moved into packages keep working.
+  const moved = { 'guide/database': 'database/', 'guide/events': 'events/' };
+  let page = location.pathname.replace(/^\/plumber-php\/?/, '').replace(/\.html$/, '');
+  page = moved[page] ?? page;
+  location.replace('https://plumberphp.dev/' + page + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="1; url=https://plumberphp.dev/">
+<p>Plumber PHP has moved to <a href="https://plumberphp.dev/">plumberphp.dev</a>.</p>
+</html>
